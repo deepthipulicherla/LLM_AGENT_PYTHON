@@ -1,0 +1,17 @@
+# qa.yaml
+base_url: "https://qa.api.smart-home.com"
+db_host: "qa-db.smart-home.com"
+db_user: "qa_user"
+db_password: "qa_password"
+
+auth:
+  client_id: "qa-client-id"
+  client_secret: "qa-secret"
+
+features:
+  auto_adjust: true
+  logging_level: "INFO"
+
+timeouts:
+  api_timeout: 10
+  ui_timeout: 20

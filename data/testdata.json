@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "username": "test_user_1",
+      "password": "Password123",
+      "role": "admin"
+    },
+    {
+      "username": "test_user_2",
+      "password": "Welcome@123",
+      "role": "viewer"
+    }
+  ],
+
+  "temperature_inputs": [
+    {
+      "room": "living-room",
+      "expected_range": { "min": 18, "max": 30 }
+    },
+    {
+      "room": "bedroom",
+      "expected_range": { "min": 16, "max": 28 }
+    }
+  ],
+
+  "api_endpoints": {
+    "login": "/auth/login",
+    "temperature": "/temperature/{room}",
+    "status": "/status"
+  }
+}

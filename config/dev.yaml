@@ -1,0 +1,17 @@
+# dev.yaml
+base_url: "https://dev.api.smart-home.com"
+db_host: "dev-db.smart-home.com"
+db_user: "dev_user"
+db_password: "dev_password"
+
+auth:
+  client_id: "dev-client-id"
+  client_secret: "dev-secret"
+
+features:
+  auto_adjust: false
+  logging_level: "DEBUG"
+
+timeouts:
+  api_timeout: 5
+  ui_timeout: 10

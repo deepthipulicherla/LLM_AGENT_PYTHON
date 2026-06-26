@@ -1,0 +1,2 @@
+2026-03-25 14:58:09,050 - INFO - insert into users(id,name,job) values (%s,%s,%s) and ('321', 'bunny', 'qa lead')
+2026-03-25 14:58:09,083 - INFO - results : []

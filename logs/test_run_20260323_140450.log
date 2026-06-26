@@ -1,0 +1,4 @@
+2026-03-23 14:04:50,949 - INFO - Starting test addition
+2026-03-23 14:04:50,950 - INFO - Calculated result : 30
+2026-03-23 14:04:50,950 - INFO - Assertion passed : result == 30
+2026-03-23 14:04:50,950 - INFO - Test completed successfully
